@@ -1,0 +1,8 @@
+https://raw.githubusercontent.com/2017mrhi/python_network_files/refs/heads/main/aaa.txt
+
+
+
+# https 사이트의 경우 ssl 인증 모듈 추가 필요! ----------------------------
+# import ssl 
+# ssl._create_default_https_context = ssl._create_unverified_context
+# -----------------------------------------------------------------
